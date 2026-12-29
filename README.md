@@ -1,8 +1,16 @@
-# React + Vite
+# Serrena
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A fashion store front end with pages for men, women and kids, a shop, product details, about and contact. The home page has a video hero, a best-sellers carousel and category sections.
 
-Currently, two official plugins are available:
+**Live:** https://serrenna.vercel.app
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Tech stack
+
+React · Vite · React Router · Material UI · Tailwind CSS · React Slick
+
+## Run locally
+
+```bash
+npm install
+npm run dev
+```
